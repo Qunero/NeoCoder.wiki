@@ -58,10 +58,10 @@ believe it or not， i'm now using gollum to finish this article； LOL
 
 # 5 功能展示
 
-## 创建页面
+## 5.1 创建页面
 ![Create](/2016/screenshot/creat-new-page.png)
 
-## 预览页面
+## 5.2 预览页面
 ![Preview](/2016/screenshot/preview-wiki-page.png)
 
 
